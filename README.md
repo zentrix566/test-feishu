@@ -101,6 +101,11 @@ python send_task_card.py
 python card_callback_server.py
 ```
 
+**启动表格轮询通知服务（新记录自动发群通知）：**
+```bash
+python bitable_poll_notify.py
+```
+
 ## 功能说明
 
 ### 基础功能
